@@ -8,7 +8,7 @@
 </head>
 
 
-<body style="background-color: black;">
+<body>
 
 
     <header style="background-color: blueviolet; padding: 10px; text-align: center;">
@@ -52,7 +52,7 @@
                                 </th>
                             </tr>
 
-                            <tr style="background-color:purple;">
+                            <tr style="background-color:blueviolet;">
                                 <th>
                                     <a href="time_inputs.html" style="color:white">Tiempo</a>
                                 </th>
@@ -64,7 +64,7 @@
                                 </th>
                             </tr>
 
-                            <tr style="background-color: blueviolet; ">
+                            <tr style="background-color: purple; ">
                                 <th>
                                     <a href="button_inputs.html" style="color:white">Botones</a>
                                 </th>
@@ -136,30 +136,36 @@
 
 
 
-            <!-- 2. <input type="time"> - Selector de hora -->
+            <!-- 2. reset - Limpiar formulario -->
             <hr style="border-color: purple;">
-            <h2>Tiempo</h2>
+            <h2>reset</h2>
 
             <p>
-                El &lt;input type="time"&gt;
-                Despliega un selector de hora en formato de 24h o 12h según el sistema operativo. El valor
-                se guarda como HH:MM. Útil para agendar citas, definir horarios de apertura, alarmas, etc.
-            </p>
+                El &lt;input type="reset"&gt; funciona
+                Al hacer clic, borra y restaura todos los campos del formulario a sus valores iniciales, como si la
+                página acabara de cargar. No envía ningún dato ni contacta al servidor.
+                Se usa con cuidado porque puede frustrar al usuario si lo presiona por accidente y pierde todo lo que
+                escribió. Hoy en día es poco recomendado en buenas prácticas de UX.
             <table style="margin: auto; background-color: blueviolet;">
 
                 <thead>
                     <tr>
-                        <th>
-                            <h3 style="color: white;">&lt;input type="time"&gt;</h3>
+                        <th colspan="2">
+                            <h3 style="color: white; text-align: center;">&lt;input type="reset"&gt; </h3>
                         </th>
                     </tr>
                 </thead>
 
                 <tbody>
                     <tr>
-                        <th>
-                            <input type="time" id="time" name="time">
-                        </th>
+                        <form>
+                            <td>
+                                <textarea placeholder="escribe algo"></textarea>
+                            </td>
+                            <td>
+                                <input type="reset" id="reset" name="reset">
+                            </td>
+                        </form>
                     </tr>
                 </tbody>
             </table>
@@ -167,21 +173,22 @@
 
 
 
-            <!-- 3. datetime-local - Fecha y hora juntas -->
+            <!-- 3. . button - Botón genérico -->
             <hr style="border-color: purple;">
-            <h2>Fecha y hora juntos</h2>
+            <h2>Botón genérico</h2>
             <p>
-                El &lt;input type="datetime-local"&gt; Combina fecha y hora en un solo campo. Permite
-                seleccionar ambos al mismo tiempo y guarda el valor como YYYY-MM-DDTHH:MM. La palabra local
-                indica que no maneja zonas horarias, trabaja con la hora del dispositivo del usuario. Se usa
-                en eventos, reservas con hora exacta, publicaciones programadas, etc.
+                El &lt;input type="button"&gt;
+                Es un botón completamente genérico y vacío por defecto. Por sí solo no hace nada, necesita que
+                JavaScript le asigne una acción mediante un evento como onclick. Es el más flexible de los cuatro porque
+                se puede usar para cualquier propósito fuera del envío de formularios, como abrir modales, cambiar
+                temas, mostrar/ocultar elementos, etc.
 
             </p>
             <table style="margin: auto; background-color: blueviolet;">
 
                 <thead>
                     <tr>
-                        <th style="color:white">&lt;input type="datetime-local"&gt;</th>
+                        <th style="color:white">&lt;input type="button"&gt;</th>
                     </tr>
                 </thead>
 
@@ -189,7 +196,11 @@
 
                     <tr>
                         <th>
-                            <input type="datetime-local" id="datetime-local" name="datetime-local">
+                            <p style="color:white">contador:<span id="numero" name="numero">0</span></p>
+                        </th>
+                        <th>
+                            <input type="button" value="Contar" id="botonContar" name="botonContar">
+                            <input type="button" value="limpiar" id="limpiarboton" name="limpiarboton">
                         </th>
                     </tr>
 
@@ -200,63 +211,46 @@
 
 
 
-            <!-- 4. month - Selector de mes y año -->
+            <!-- 4. image - Botón con imagen -->
             <hr style="margin: auto; border-color: purple;">
-            <h2>Mes</h2>
+            <h2>Imagen</h2>
 
 
             <p>
-                El &lt;input type="month"&gt; Permite seleccionar únicamente un mes y un año, sin importar
-                el día. El valor se guarda como YYYY-MM. Ideal para fechas de vencimiento de tarjetas,
-                filtros de reportes mensuales o períodos de facturación.
-            </p>
+                El &lt;input type="image"&gt;Funciona exactamente igual que submit, envía el formulario, pero en lugar
+                de mostrar un botón de texto, muestra una imagen personalizada como botón. Requiere el atributo src con
+                la ruta de la imagen y alt para accesibilidad.
+                Un detalle curioso: también envía las coordenadas X e Y del punto exacto donde el usuario hizo clic
+                dentro de la imagen.
             <table style="margin: auto; background-color: blueviolet;">
 
                 <thead>
                     <tr>
-                        <th style="color: white;">&lt;input type="month"&gt;</th>
+                        <th style="color: white;">&lt;input type="image" src="boton.png" alt="Enviar"&gt;</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <th>
-                            <input type="month" id="month" name="month">
-                        </th>
+                        <form action="" method="get" onsubmit="alert('presionaste una imagen')">
+                            <th>
+                                <input type="image"
+                                    src="https://thumbs.dreamstime.com/b/presione-aqu%C3%AD-el-bot%C3%B3n-78846460.jpg"
+                                    alt="press" height="90px" width="90px">
+
+                            </th>
+                        </form>
                     </tr>
                 </tbody>
             </table>
-
-
-            <!-- 5. week - Selector de semana -->
-            <hr style="margin: auto; border-color: purple;">
-            <h2>Semana</h2>
-
-            <p>
-                El &lt;input type="week"&gt; Permite seleccionar una semana específica dentro de un año. El
-                valor se guarda como YYYY-W## donde ## es el número de semana (del 1 al 52). Es el menos
-                común, pero útil en planificación de proyectos, turnos laborales o reportes semanales.</p>
-
-            <table style="margin: auto; background-color: blueviolet;">
-
-                <head>
-                    <tr>
-                        <th style="color: white;">&lt;input type="week"&gt;</th>
-                    </tr>
-                </head>
-
-                <tbody>
-                    <tr>
-                        <th>
-                            <input type="week" id="week" name="week">
-                        </th>
-                    </tr>
-                </tbody>
-
-            </table>
-
         </td>
         </tr>
         </table>
+
+
+
+
+
+
     </main>
 
 
@@ -266,6 +260,32 @@
     </footer>
 
 
+    <script>
+        let contador = 0;
+        let limpiador = 0;
+
+        const boton = document.getElementById('botonContar')
+        const limpiarB = document.getElementById('limpiarboton')
+
+        function contarNumero() {
+            contador++;
+            document.getElementById('numero').textContent = contador;
+        }
+
+        boton.onclick = contarNumero;
+
+        <!--funcion para limpiar-->
+
+        function Limpiar() {
+            limpiador = contador = 0;
+            document.getElementById('numero').textContent = limpiador;
+        }
+        limpiarB.onclick = Limpiar;
+
+        function presionarimagen() {
+
+        }
+    </script>
 
 </body>
 
