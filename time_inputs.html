@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de inputs</title>
+</head>
+
+
+<body>
+
+
+    <header style="background-color: blueviolet; padding: 10px; text-align: center;">
+        <h1 style="color:white">
+            Tipos de inputs
+        </h1>
+    </header>
+
+    <main>
+
+        <nav>
+            <table border="0" style="width: 100%;">
+
+                <tr>
+
+                    <th style="width: 20%;">
+
+                    </th>
+                    <th style="width: 1%;">
+
+                    </th>
+                    <th style="width: 75%;">
+
+                    </th>
+
+                </tr>
+
+                <tr>
+                    <td>
+                        <table border="0" style="margin: auto; width: 100%; height: 1200px;">
+                            <tr style="background-color:blueviolet;">
+                                <th>
+                                    <a href="index.html" style="color: white;">Inicio</a>
+                                </th>
+                            </tr>
+
+
+                            <tr style="background-color: blueviolet; ">
+                                <th>
+                                    <a href="text_inputs.html" style="color:white">Texto</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color:purple;">
+                                <th>
+                                    <a href="time_inputs.html" style="color:white">Tiempo</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: blueviolet; ">
+                                <th>
+                                    <a href="option_inputs.html" style="color:white">Selecciones y opciones</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: blueviolet; ">
+                                <th>
+                                    <a href="button_inputs.html" style="color:white">Botones</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: blueviolet; ">
+                                <th>
+                                    <a href="specials_inputs.html" style="color:white">Especiales</a>
+                                </th>
+                            </tr>
+                        </table>
+                    </td>
+        </nav>
+
+
+
+        <td>
+            <h1></h1>
+        </td>
+
+
+        <td style="background-color: violet;">
+
+
+
+            <h1>Inputs de tipo Fecha y hora</h1>
+
+            <h2>¿Que es un input de tipo Fecha y hora?</h2>
+
+
+            <p> Los <b style="color: red;">&lt;input&gt;</b>inputs de fecha y hora son especiales porque en
+                lugar de escribir texto libre, abren un selector
+                visual (calendario o reloj) proporcionado por el navegador, evitando errores de formato.
+            </p>
+
+
+            <!-- 1. <input type"date"> - Selector de fecha  -->
+            <hr style="border-color: purple;">
+            <h2>Fecha</h2>
+
+            <p>
+                El &lt;input type="date"&gt; Muestra un selector de calendario para elegir un día
+                específico. El valor se guarda en formato YYYY-MM-DD (año-mes-día) internamente, aunque el
+                navegador lo puede mostrar diferente según el idioma del sistema. Se usa para fechas de
+                nacimiento, reservaciones, vencimientos, etc.
+            </p>
+            <table style="background-color:blueviolet; margin: auto;">
+                <thead>
+                    <tr>
+                        <th>
+                            <h3 style="color:white">&lt;input type="date"&gt;</h3>
+                        </th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>
+
+                            <input type="date" id="date" name="date">
+                        </th>
+                    </tr>
+                </tbody>
+
+            </table>
+
+
+
+
+
+            <!-- 2. <input type="time"> - Selector de hora -->
+            <hr style="border-color: purple;">
+            <h2>Tiempo</h2>
+
+            <p>
+                El &lt;input type="time"&gt;
+                Despliega un selector de hora en formato de 24h o 12h según el sistema operativo. El valor
+                se guarda como HH:MM. Útil para agendar citas, definir horarios de apertura, alarmas, etc.
+            </p>
+            <table style="margin: auto; background-color: blueviolet;">
+
+                <thead>
+                    <tr>
+                        <th>
+                            <h3 style="color: white;">&lt;input type="time"&gt;</h3>
+                        </th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>
+                            <input type="time" id="time" name="time">
+                        </th>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+            <!-- 3. datetime-local - Fecha y hora juntas -->
+            <hr style="border-color: purple;">
+            <h2>Fecha y hora juntos</h2>
+            <p>
+                El &lt;input type="datetime-local"&gt; Combina fecha y hora en un solo campo. Permite
+                seleccionar ambos al mismo tiempo y guarda el valor como YYYY-MM-DDTHH:MM. La palabra local
+                indica que no maneja zonas horarias, trabaja con la hora del dispositivo del usuario. Se usa
+                en eventos, reservas con hora exacta, publicaciones programadas, etc.
+
+            </p>
+            <table style="margin: auto; background-color: blueviolet;">
+
+                <thead>
+                    <tr>
+                        <th style="color:white">&lt;input type="datetime-local"&gt;</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <th>
+                            <input type="datetime-local" id="datetime-local" name="datetime-local">
+                        </th>
+                    </tr>
+
+            </table>
+
+
+
+
+
+
+            <!-- 4. month - Selector de mes y año -->
+            <hr style="margin: auto; border-color: purple;">
+            <h2>Mes</h2>
+
+
+            <p>
+                El &lt;input type="month"&gt; Permite seleccionar únicamente un mes y un año, sin importar
+                el día. El valor se guarda como YYYY-MM. Ideal para fechas de vencimiento de tarjetas,
+                filtros de reportes mensuales o períodos de facturación.
+            </p>
+            <table style="margin: auto; background-color: blueviolet;">
+
+                <thead>
+                    <tr>
+                        <th style="color: white;">&lt;input type="month"&gt;</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>
+                            <input type="month" id="month" name="month">
+                        </th>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            <!-- 5. week - Selector de semana -->
+            <hr style="margin: auto; border-color: purple;">
+            <h2>Semana</h2>
+
+            <p>
+                El &lt;input type="week"&gt; Permite seleccionar una semana específica dentro de un año. El
+                valor se guarda como YYYY-W## donde ## es el número de semana (del 1 al 52). Es el menos
+                común, pero útil en planificación de proyectos, turnos laborales o reportes semanales.</p>
+
+            <table style="margin: auto; background-color: blueviolet;">
+
+                <head>
+                    <tr>
+                        <th style="color: white;">&lt;input type="week"&gt;</th>
+                    </tr>
+                </head>
+
+                <tbody>
+                    <tr>
+                        <th>
+                            <input type="week" id="week" name="week">
+                        </th>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </td>
+        </tr>
+        </table>
+    </main>
+
+
+    <footer style="background-color: blueviolet; text-align: center; padding: 10px; color: white;">
+        <p>Tipos de inputs HTML &copy; 2025</p>
+        <p>Elaborado por: <b>Santiago Elias Peña Segura </b></p>
+    </footer>
+
+
+
+</body>
+
+</html>

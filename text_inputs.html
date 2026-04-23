@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de inputs</title>
+</head>
+
+
+<body>
+
+
+    <header style="background-color: blueviolet; padding: 10px; text-align: center;">
+        <h1 style="color:white">
+            Tipos de inputs
+        </h1>
+    </header>
+
+    <main>
+
+        <nav>
+            <table border="0" style="width: 100%;">
+
+                <tr>
+
+                    <th style="width: 20%;">
+
+                    </th>
+                    <th style="width: 1%;">
+
+                    </th>
+                    <th style="width: 75%;">
+
+                    </th>
+
+                </tr>
+
+                <tr>
+                    <td>
+                        <table border="0" style="margin: auto; width: 100%; height: 1490px;">
+                            <tr style="background-color:blueviolet;">
+                                <th>
+                                    <a href="index.html" style="color: white;">Inicio</a>
+                                </th>
+                            </tr>
+
+
+                            <tr style="background-color:purple; ">
+                                <th>
+                                    <a href="text_inputs.html" style="color:white">Texto</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: blueviolet;">
+                                <th>
+                                    <a href="time_inputs.html" style="color:white">Tiempo</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: blueviolet; ">
+                                <th>
+                                    <a href="option_inputs.html" style="color:white">Selecciones y opciones</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: blueviolet; ">
+                                <th>
+                                    <a href="button_inputs.html" style="color:white">Botones</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: blueviolet; ">
+                                <th>
+                                    <a href="specials_inputs.html" style="color:white">Especiales</a>
+                                </th>
+                            </tr>
+                        </table>
+                    </td>
+
+
+
+
+                    <td>
+                        <h1></h1>
+                    </td>
+
+
+                    <td style="background-color: violet;">
+
+                        <h1>Inputs de tipo textual</h1>
+
+                        <h2>¿Que es un input de tipo textual?</h2>
+
+
+                        <p> Un <b style="color: red;">&lt;input&gt;</b>
+                            de tipo textual son aquellos donde el usuario
+                            escribe informacion con el teclado, entre estos inputs tenemos los siguientes:
+                        </p>
+
+
+                        <!-- 1. <input type"text"> - Texto de una línea  -->
+                        <hr style="border-color: purple;">
+                        <h2>textual</h2>
+
+                        <p>
+                            El &lt;input type="text"&gt; es el más básico y genérico. Acepta cualquier carácter:
+                            letras, números, símbolos.
+                            Se usa para nombres, apellidos, títulos, o cualquier dato de texto libre sin
+                            restricciones.
+                        </p>
+                        <table style="background-color:blueviolet; margin: auto;">
+                            <thead>
+                                <tr>
+                                    <th>
+                                        <h3 style="color:white">&lt;input type="text"&gt;</h3>
+                                    </th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <th>
+
+                                        <input type="text">
+                                    </th>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+
+
+
+
+                        <!-- 2. <input type="password"> - Oculta lo que se escribe -->
+                        <hr style="border-color: purple;">
+                        <h2>Contraseñas</h2>
+
+                        <p>
+                            El &lt;input type="password"&gt; Igual que text, pero oculta los caracteres con puntos
+                            o asteriscos mientras escribes. Su propósito es proteger información sensible
+                            como contraseñas o PINs, evitando que alguien vea la pantalla y lo lea.
+                        </p>
+                        <table style="margin: auto; background-color: blueviolet;">
+
+                            <thead>
+                                <tr>
+                                    <th>
+                                        <h3 style="color: white;">&lt;input type="password"&gt;</h3>
+                                    </th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <th>
+                                        <input type="password" id="password" name="password" placeholder="Escribe aqui">
+                                    </th>
+                                </tr>
+                            </tbody>
+
+
+                        </table>
+
+                        <!-- 3. email - Valida formato de correo -->
+                        <hr style="border-color: purple;">
+                        <h2>Correos</h2>
+                        <p>
+                            El &lt;input type="email"&gt;valida automáticamente que el texto tenga formato de correo
+                            electrónico,
+                            es decir, que contenga @ y un dominio. En móviles además muestra un teclado
+                            especial con el símbolo @ visible.
+
+                        </p>
+                        <table style="margin: auto; background-color: blueviolet;">
+
+                            <thead>
+                                <tr>
+                                    <th style="color:white">&lt;input type="email"&gt;</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <form action="" method="get" onsubmit="alert('Efectivamente es un correo')">
+                                    <tr>
+                                        <th>
+                                            <label style="color: white;" for="email">Ingrese su correo</label>
+                                            <input type="email" id="email" name="email"
+                                                placeholder="example@outlook.com" required>
+                                            <button type="submit">Verificar</button>
+                                        </th>
+                                    </tr>
+                                </form>
+                        </table>
+
+
+
+
+
+
+                        <!-- 4. <input type="number"> - Solo acepta números -->
+                        <hr style="margin: auto; border-color: purple;">
+                        <h2>Numerico</h2>
+
+
+                        <p>
+                            El &lt;input type="number"&gt; Solo acepta dígitos numéricos. Permite definir un mínimo
+                            y máximo
+                            con min y max, y agrega flechitas para subir o bajar el valor. Ideal para edades,
+                            cantidades o precios.
+                        </p>
+                        <table style="margin: auto; background-color: blueviolet;">
+
+                            <thead>
+                                <tr>
+                                    <th style="color: white;">&lt;input type="number"&gt; min="0" max="100"</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <form action="" method="get" onsubmit="alert('¡Si es un numero!')">
+
+                                    <tr>
+                                        <th>
+                                            <label style="color: white;" for="number">Ingrese su numero</label>
+                                            <input type="number" id="number" name="number" min="0" max="100"
+                                                placeholder="0-100" required>
+                                            <button type="submit">Verificar</button>
+                                        </th>
+                                    </tr>
+
+                                </form>
+                            </tbody>
+                        </table>
+
+
+                        <!-- 5. <input type="tel"> - Para números de teléfono -->
+                        <hr style="margin: auto; border-color: purple;">
+                        <h2>telefono</h2>
+
+                        <p>
+                            El &lt;input type="tel"&gt; fue pensado para números de teléfono. No valida el formato
+                            por sí solo (porque los formatos
+                            varían por país), pero en dispositivos móviles abre directamente el teclado numérico,
+                            mejorando la experiencia del usuario.</p>
+
+                        <table style="margin: auto; background-color: blueviolet;">
+
+                            <head>
+                                <tr>
+                                    <th style="color: white;">&lt;input type="tel"&gt;</th>
+                                </tr>
+                            </head>
+
+                            <tbody>
+                                <form action="" method="get" onsubmit="alert('¡No telefono correcto!')">
+                                    <tr>
+                                        <th>
+                                            <label style="color: white;" for="tel">Ingrese su número:</label>
+                                            <input type="tel" id="tel" nombre="tel" placeholder="0958934556"
+                                                pattern="[0-9]{7,15}" title="solo numeros entre 7 y 15 digitos"
+                                                required>
+                                            <button type="submit">Verificar</button>
+                                        </th>
+                                    </tr>
+                                </form>
+                            </tbody>
+
+                        </table>
+
+
+
+
+                        <!-- 6. url - Valida formato de enlace -->
+                        <hr style="margin: auto; border-color: purple;">
+                        <h2>URL</h2>
+
+                        <p>
+                            El &lt;input type="url"&gt; Valida que el texto tenga formato de enlace web, esperando
+                            que
+                            empiece con https:// o
+                            http://. Se usa en formularios donde el usuario debe ingresar un sitio web o perfil en
+                            línea.</p>
+
+                        <table style="margin: auto; background-color: blueviolet;">
+
+                            <thead>
+                                <tr>
+                                    <th style="color: white;">&lt;input type="url"&gt;</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <form action="" method="get" onsubmit="alert('!URL correcta!')">
+                                    <tr>
+                                        <th>
+                                            <label style="color: white;" for="url">Ingrese su url:</label>
+                                            <input type="url" id="url" name="url" placeholder="https://ejemplo.com"
+                                                required>
+                                            <button type="submit">Verificar</button>
+                                        </th>
+                                    </tr>
+                                </form>
+                            </tbody>
+                        </table>
+
+
+                        <!-- 7. search - Campo de búsqueda -->
+                        <hr style="margin: auto; border-color: purple;">
+                        <h2>Busqueda</h2>
+
+                        <p>
+                            El &lt;input type="search"&gt;Funcionalmente similar a text, pero semánticamente indica
+                            que
+                            es un campo de búsqueda.
+                            Algunos navegadores le agregan una "X" para borrar el contenido rápidamente, y mejora la
+                            accesibilidad al indicar su propósito claramente.</p>
+                        <table style="margin: auto; background-color: blueviolet;">
+                            <thead>
+                                <tr>
+                                    <th style="color:white;">&lt;input type="search"&gt;</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th><input type="search" id="search" name="search" placeholder="busca algo"></th>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </nav>
+    </main>
+
+
+    <footer style="background-color: blueviolet; text-align: center; padding: 10px; color: white;">
+        <p>Tipos de inputs HTML &copy; 2025</p>
+        <p>Elaborado por: <b>Santiago Elias Peña Segura </b></p>
+    </footer>
+
+
+
+</body>
+
+</html>

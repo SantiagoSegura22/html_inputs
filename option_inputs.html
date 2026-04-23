@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de inputs</title>
+</head>
+
+
+<body>
+
+
+    <header style="background-color: blueviolet; padding: 10px; text-align: center;">
+        <h1 style="color:white">
+            Tipos de inputs
+        </h1>
+    </header>
+
+    <main>
+
+        <nav>
+            <table border="0" style="width: 100%;">
+
+                <tr>
+
+                    <th style="width: 20%;">
+
+                    </th>
+                    <th style="width: 1%;">
+
+                    </th>
+                    <th style="width: 75%;">
+
+                    </th>
+
+                </tr>
+
+                <tr>
+                    <td>
+                        <table border="0" style="margin: auto; width: 100%; height: 890px;">
+                            <tr style="background-color:blueviolet;">
+                                <th>
+                                    <a href="index.html" style="color: white;">Inicio</a>
+                                </th>
+                            </tr>
+
+
+                            <tr style="background-color: blueviolet; ">
+                                <th>
+                                    <a href="text_inputs.html" style="color:white">Texto</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: blueviolet;">
+                                <th>
+                                    <a href="time_inputs.html" style="color:white">Tiempo</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: purple; ">
+                                <th>
+                                    <a href="option_inputs.html" style="color:white">Selecciones y opciones</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: blueviolet; ">
+                                <th>
+                                    <a href="button_inputs.html" style="color:white">Botones</a>
+                                </th>
+                            </tr>
+
+                            <tr style="background-color: blueviolet; ">
+                                <th>
+                                    <a href="specials_inputs.html" style="color:white">Especiales</a>
+                                </th>
+                            </tr>
+                        </table>
+                    </td>
+        </nav>
+
+
+
+        <td>
+            <h1></h1>
+        </td>
+
+
+        <td style="background-color: violet;">
+
+            <h1>Inputs de tipo seleccion y opcion</h1>
+
+            <h2>¿Que es un input de seleccion y opcion?</h2>
+
+
+            <p> Un <b style="color: red;">&lt;input&gt;</b>
+                de tipo option Estos inputs no reciben texto escrito, sino que permiten al usuario elegir entre opciones
+                predefinidas mediante clics o arrastre.
+            </p>
+
+
+            <!-- 1. checkbox - Casilla de verificación -->
+            <hr style="border-color: purple;">
+            <h2>checkbox</h2>
+
+            <p>
+                El &lt;input type="checkbox"&gt; Es una casilla que tiene dos estados: marcada o desmarcada. El usuario
+                puede activar o desactivar múltiples checkboxes de forma independiente al mismo tiempo. Se usa para
+                aceptar términos y condiciones, seleccionar preferencias, filtros de búsqueda, listas de tareas, etc.
+                Un detalle importante: si no está marcado, no envía ningún valor al formulario. Solo envía datos cuando
+                está activo.
+            </p>
+            <table style="background-color:blueviolet; margin: auto;">
+                <thead>
+                    <tr>
+                        <th>
+                            <h3 style="color:white">&lt;input type="checkbox"&gt;</h3>
+                        </th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>
+
+                            <input type="checkbox" id="checkbox" name="checkbox"><b style="color:white">Acepto
+                                términos</b>
+                        </th>
+                    </tr>
+                </tbody>
+
+            </table>
+
+
+
+
+
+            <!-- 2. radio - Opción única del grupo -->
+            <hr style="border-color: purple;">
+            <h2>radio</h2>
+
+            <p>
+                El &lt;input type="radio"&gt; Similar al checkbox visualmente, pero con una diferencia clave: dentro
+                de un mismo grupo solo se puede elegir una opción a la vez. El agrupamiento se logra dando el mismo
+                valor al atributo name en todos los radios relacionados. Al seleccionar uno, los demás se desmarcan
+                automáticamente.
+                Se usa para seleccionar género, método de pago, nivel de experiencia, o cualquier situación donde las
+                opciones sean mutuamente excluyentes.
+            </p>
+            <table style="margin: auto; background-color: blueviolet;">
+
+                <thead>
+                    <tr>
+                        <th>
+                            <h3 style="color: white;">&lt;input type="radio"&gt;</h3>
+                        </th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>
+                            <input type="radio" id="genero" name="genero" value="f">Femenino
+                            <input type="radio" id="genero" name="genero" value="m">Masculino
+                        </th>
+                    </tr>
+                </tbody>
+
+
+            </table>
+
+            <!-- 3. range - Control deslizante -->
+            <hr style="border-color: purple;">
+            <h2>Rango</h2>
+            <p>
+                El &lt;input type="range"&gt;Muestra una barra deslizante que el usuario arrastra para elegir un valor
+                numérico dentro de un rango definido por min y max. Por defecto el valor va de 0 a 100. No muestra el
+                número elegido por sí solo, por lo que generalmente se acompaña de un texto que refleja el valor en
+                tiempo real con JavaScript.
+                Se usa para controles de volumen, brillo, nivel de satisfacción, filtros de precio, intensidad de algo,
+                etc.
+            </p>
+            <table style="margin: auto; background-color: blueviolet;">
+
+                <thead>
+                    <tr>
+                        <th style="color:white">&lt;input type="range"&gt;</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>
+                            <input type="range" id="rango" name="rango" min="0" max="100">
+                        </th>
+                    </tr>
+            </table>
+        </td>
+        </tr>
+        </table>
+    </main>
+
+
+    <footer style="background-color: blueviolet; text-align: center; padding: 10px; color: white;">
+        <p>Tipos de inputs HTML &copy; 2025</p>
+        <p>Elaborado por: <b>Santiago Elias Peña Segura </b></p>
+    </footer>
+
+</body>
+
+</html>
